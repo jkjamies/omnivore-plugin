@@ -21,6 +21,7 @@ import org.gradle.api.tasks.*
 import org.gradle.internal.logging.text.StyledTextOutput
 import org.gradle.internal.logging.text.StyledTextOutput.Style
 import org.gradle.internal.logging.text.StyledTextOutputFactory
+import org.gradle.work.DisableCachingByDefault
 import java.io.File
 
 /**
@@ -32,6 +33,7 @@ import java.io.File
  * When both unit and instrumented test data is present, reports them as
  * separate sections with independent thresholds rather than merging.
  */
+@DisableCachingByDefault(because = "Report generation is fast and depends on volatile probe data files")
 abstract class OmnivoreReportTask : DefaultTask() {
 
     @get:Internal

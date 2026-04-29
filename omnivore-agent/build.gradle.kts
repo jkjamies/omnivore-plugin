@@ -76,7 +76,7 @@ publishing {
             pom {
                 name.set("Omnivore Agent")
                 description.set("JVM bytecode instrumentation agent for Omnivore code coverage")
-                url.set("https://github.com/jkjamies/coverage-tool")
+                url.set("https://github.com/jkjamies/omnivore-plugin")
                 licenses {
                     license {
                         name.set("Apache License, Version 2.0")
@@ -90,9 +90,9 @@ publishing {
                     }
                 }
                 scm {
-                    url.set("https://github.com/jkjamies/coverage-tool")
-                    connection.set("scm:git:git://github.com/jkjamies/coverage-tool.git")
-                    developerConnection.set("scm:git:ssh://github.com/jkjamies/coverage-tool.git")
+                    url.set("https://github.com/jkjamies/omnivore-plugin")
+                    connection.set("scm:git:git://github.com/jkjamies/omnivore-plugin.git")
+                    developerConnection.set("scm:git:ssh://github.com/jkjamies/omnivore-plugin.git")
                 }
             }
         }
